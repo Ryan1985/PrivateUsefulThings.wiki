@@ -22,5 +22,3 @@
 			return 2;
 		}*/
 	}
-
-[Go To Home](https://github.com/Ryan1985/PrivateUsefulThings/wiki)
