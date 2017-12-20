@@ -1,1 +1,1 @@
-[返回首页](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E9%A6%96%E9%A1%B5)
+[Go To Home](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E9%A6%96%E9%A1%B5)
