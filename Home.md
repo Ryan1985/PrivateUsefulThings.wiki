@@ -1,3 +1,5 @@
 Welcome to the PrivateUsefulThings wiki!<br/>
 [JS校验移动手机号](https://github.com/Ryan1985/PrivateUsefulThings/wiki/Js%E6%A0%A1%E9%AA%8C%E7%A7%BB%E5%8A%A8%E6%89%8B%E6%9C%BA%E5%8F%B7)<br/>
 [移动短信验证接口](https://github.com/Ryan1985/PrivateUsefulThings/wiki/Fun-%E7%A7%BB%E5%8A%A8%E7%9F%AD%E4%BF%A1%E9%AA%8C%E8%AF%81%E6%8E%A5%E5%8F%A3)
+<br/>
+[VS2017设置版权](https://github.com/Ryan1985/PrivateUsefulThings/wiki/VS2017%E8%AE%BE%E7%BD%AE%E7%89%88%E6%9D%83%E7%9A%84%E6%96%B9%E6%B3%95)
