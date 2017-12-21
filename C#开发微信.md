@@ -1,0 +1,9 @@
+[C#开发微信门户及应用(一)之微信接口的如何使用（图）](http://www.php.cn/csharp-article-368502.html)
+<br/>
+[C#开发微信门户及应用(二)之微信消息处理和应答的图文代码教程](http://www.php.cn/csharp-article-368503.html)
+<br/>
+[C#开发微信门户及应用(三)之文本消息和图文消息应答](http://www.php.cn/csharp-article-368504.html)
+<br/>
+[C#开发微信门户及应用(四)之关注用户列表及详细信息管理](http://www.php.cn/csharp-article-368505.html)
+<br/>
+[C#开发微信门户及应用(五)之用户分组信息管理](http://www.php.cn/csharp-article-368506.html)
