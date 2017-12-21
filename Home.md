@@ -9,3 +9,5 @@ Welcome to the PrivateUsefulThings wiki!<br/>
 [总结.NET如何获取当前路径的方法](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E6%80%BB%E7%BB%93.NET%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E8%B7%AF%E5%BE%84%E7%9A%84%E6%96%B9%E6%B3%95)
 <br/>
 [C#开发微信](https://github.com/Ryan1985/PrivateUsefulThings/wiki/C%23%E5%BC%80%E5%8F%91%E5%BE%AE%E4%BF%A1)
+<br/>
+[总结.NET平台上一些常用的框架](http://www.php.cn/csharp-article-367942.html)
