@@ -5,3 +5,5 @@ Welcome to the PrivateUsefulThings wiki!<br/>
 [VS2017设置版权](https://github.com/Ryan1985/PrivateUsefulThings/wiki/VS2017%E8%AE%BE%E7%BD%AE%E7%89%88%E6%9D%83%E7%9A%84%E6%96%B9%E6%B3%95)
 <br/>
 [代码详解Asp.Net MVC过滤器](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E4%BB%A3%E7%A0%81%E8%AF%A6%E8%A7%A3Asp.Net-MVC%E8%BF%87%E6%BB%A4%E5%99%A8)
+<br/>
+[总结.NET如何获取当前路径的方法](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E6%80%BB%E7%BB%93.NET%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E8%B7%AF%E5%BE%84%E7%9A%84%E6%96%B9%E6%B3%95)
