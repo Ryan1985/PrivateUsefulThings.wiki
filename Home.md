@@ -11,3 +11,5 @@ Welcome to the PrivateUsefulThings wiki!<br/>
 [C#开发微信](https://github.com/Ryan1985/PrivateUsefulThings/wiki/C%23%E5%BC%80%E5%8F%91%E5%BE%AE%E4%BF%A1)
 <br/>
 [总结.NET平台上一些常用的框架](http://www.php.cn/csharp-article-367942.html)
+<br/>
+[死锁的概念与死锁的条件](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E6%AD%BB%E9%94%81%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%AD%BB%E9%94%81%E7%9A%84%E6%9D%A1%E4%BB%B6)
