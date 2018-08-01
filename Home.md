@@ -15,3 +15,4 @@ Welcome to the PrivateUsefulThings wiki!<br/>
 [死锁的概念与死锁的条件](https://github.com/Ryan1985/PrivateUsefulThings/wiki/%E6%AD%BB%E9%94%81%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%AD%BB%E9%94%81%E7%9A%84%E6%9D%A1%E4%BB%B6)
 <br/>
 [git删除远端文件夹](https://github.com/Ryan1985/PrivateUsefulThings/wiki/git%E5%88%A0%E9%99%A4%E8%BF%9C%E7%AB%AF%E6%96%87%E4%BB%B6%E6%88%96%E8%80%85%E6%96%87%E4%BB%B6%E5%A4%B9)
+[SQL XMLPth 合并字符串](https://github.com/Ryan1985/PrivateUsefulThings/wiki/SQL-XMLPATH-%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%90%88%E5%B9%B6)
