@@ -19,3 +19,5 @@ Welcome to the PrivateUsefulThings wiki!<br/>
 [SQL XMLPth 合并字符串](https://github.com/Ryan1985/PrivateUsefulThings/wiki/SQL-XMLPATH-%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%90%88%E5%B9%B6)
 <br/>
 [Sourceforge Mirror Sites](https://github.com/Ryan1985/PrivateUsefulThings/wiki/sourceforge%E9%95%9C%E5%83%8F)
+<br/>
+[VSCode安装go语言开发环境，go插件问题解决](https://github.com/Ryan1985/PrivateUsefulThings/wiki/VSCode%E5%AE%89%E8%A3%85go%E8%AF%AD%E8%A8%80%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%EF%BC%8Cgo%E6%8F%92%E4%BB%B6%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3)
