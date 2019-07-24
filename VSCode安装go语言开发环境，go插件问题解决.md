@@ -1,7 +1,3 @@
-win10 + GOLANG + VSCODE 
-[新方法](https://studygolang.com/articles/22135#reply0)
-
-***
 
 在安装go插件时，会自动更新很多依赖库文件，都是从Github更新下来，但是因为Github的文件中，多有应用go官网中的文件，导致，因为网络缘故，不能直接下载，导致安装失败，如下：
 <br/>
